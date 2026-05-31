@@ -23,12 +23,3 @@ Run tests or simulation without starting the server:
 ```bash
 python test_cases.py
 python simulation.py
-
-
-
-
-```bash
-gh repo create USERNAME/REPO --public --source=. --remote=origin --push
-```
-
-If you want, I can run the git commands for you here (I may need your Git credentials or GitHub CLI logged in). Otherwise follow the steps above.
