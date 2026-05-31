@@ -23,26 +23,9 @@ Run tests or simulation without starting the server:
 ```bash
 python test_cases.py
 python simulation.py
-```
 
-## Push to GitHub
 
-Run these commands in the project root to initialize and push to a new GitHub repository:
 
-```bash
-# initialize local repo
-git init
-git add .
-git commit -m "Initial commit"
-
-# create remote (replace <URL> with your repo URL)
-git remote add origin <git@github.com:USERNAME/REPO.git or https://github.com/USERNAME/REPO.git>
-
-git branch -M main
-git push -u origin main
-```
-
-If you prefer the GitHub CLI and it's installed:
 
 ```bash
 gh repo create USERNAME/REPO --public --source=. --remote=origin --push
